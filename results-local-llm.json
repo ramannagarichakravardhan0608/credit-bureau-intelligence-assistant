@@ -1,0 +1,689 @@
+{
+  "source_scope": "domains",
+  "mode": "offline",
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "python": "3.12.16",
+  "hardware": "macOS-26.7.3-arm64-arm-64bit",
+  "warmup_seconds": 6.101,
+  "calibration_correct_of_20": {
+    "0.35": 20,
+    "0.4": 20,
+    "0.45": 20,
+    "0.48": 20,
+    "0.5": 20,
+    "0.55": 20,
+    "0.6": 20,
+    "0.65": 20,
+    "0.7": 20
+  },
+  "min_cosine": 0.48,
+  "answer_proxy": "36/36 (100.0%)",
+  "citation_proxy": "36/36 (100.0%)",
+  "source_compliance": "36/36 (100.0%)",
+  "unsupported": "11/11 (100.0%)",
+  "restricted_explained": "4/4 (100.0%)",
+  "excluded_page_questions_abstained": "unmeasured",
+  "excluded_page_questions_answered": [],
+  "unrelated_notice": "16/16 (100.0%)",
+  "mean_seconds": 3.34382,
+  "p95_seconds": 7.81306,
+  "verified_hf_answers": 0,
+  "local_llm_answers": 16,
+  "mean_verified_hf_seconds": null,
+  "fallbacks": 20,
+  "usage_records": 0,
+  "estimated_mean_inr_for_metered_calls": null,
+  "failures": [],
+  "answers": [
+    {
+      "question": "What is in the TransUnion CIBIL credit report?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 6.02915,
+      "source": "https://www.cibil.com/faq/understand-your-credit-score-and-report",
+      "text": "A CIBIL credit report, also known as a Credit Information Report (CIR), contains information about repayments across lenders and loans over time, including credit accounts, balances, payment history, and inquiries.",
+      "evidence": [
+        {
+          "score": 0.925,
+          "url": "https://www.cibil.com/faq/understand-your-credit-score-and-report",
+          "text": "A CIBIL credit report, also called a Credit Information Report (CIR), records repayments across lenders and loans over time. It includes credit accounts, balances, payment history and enquiries."
+        }
+      ]
+    },
+    {
+      "question": "What does Experian include in its credit report?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.47216,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "The credit bureau includes in its credit report identifying details, credit accounts, balances, payment history, lender enquiries, and bankruptcy information.",
+      "evidence": [
+        {
+          "score": 0.812,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "An Experian credit report covers identifying details, credit accounts, balances, payment history, lender enquiries and bankruptcy information."
+        },
+        {
+          "score": 0.631,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "If an account is not reflecting in your Experian report, raise a dispute in the Dispute section of its portal and mention the missing account."
+        },
+        {
+          "score": 0.638,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian is not authorised to amend or change credit report data without the specific written consent of the lender who provided it."
+        }
+      ]
+    },
+    {
+      "question": "What is an Equifax credit report?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.09537,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "An Equifax credit report tracks borrowing history supplied by lenders, including current and closed loans.",
+      "evidence": [
+        {
+          "score": 0.962,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "An Equifax credit report tracks borrowing history supplied by lenders, including current and closed loans."
+        }
+      ]
+    },
+    {
+      "question": "What information is in a CRIF High Mark credit report?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.64269,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+      "text": "A CRIF credit report includes identifying information, credit accounts, whether payments are overdue, and recent credit enquiries.",
+      "evidence": [
+        {
+          "score": 0.975,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+          "text": "A CRIF credit report describes a borrower’s credit profile. It includes identifying information, credit accounts, whether payments are overdue and recent credit enquiries."
+        }
+      ]
+    },
+    {
+      "question": "What is the Experian credit score range?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.92394,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Experian describes a credit score as a three-digit estimate of the likelihood of obtaining credit. Scores range from 300 to 900.",
+      "evidence": [
+        {
+          "score": 0.904,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian describes a credit score as a three-digit estimate of the likelihood of obtaining credit. Scores range from 300 to 900."
+        }
+      ]
+    },
+    {
+      "question": "Which factors determine my CIBIL score?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.60318,
+      "source": "https://www.cibil.com/faq-brochure",
+      "text": "CIBIL bases its score mainly on repayment history, credit utilisation, the age of your credit accounts, and credit enquiries.",
+      "evidence": [
+        {
+          "score": 0.886,
+          "url": "https://www.cibil.com/faq-brochure",
+          "text": "CIBIL bases its score mainly on repayment history, credit utilisation, the age of your credit accounts and credit enquiries."
+        }
+      ]
+    },
+    {
+      "question": "How can I improve my CIBIL score?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 5.10135,
+      "source": "https://www.cibil.com/faq/credit-score-and-loan-basics",
+      "text": "CIBIL recommends paying on time, keeping balances low, applying for credit sparingly and maintaining a mix of secured and unsecured borrowing. Review your credit history regularly.",
+      "evidence": [
+        {
+          "score": 0.894,
+          "url": "https://www.cibil.com/faq/credit-score-and-loan-basics",
+          "text": "CIBIL recommends paying on time, keeping balances low, applying for credit sparingly and maintaining a mix of secured and unsecured borrowing. Review your credit history regularly."
+        }
+      ]
+    },
+    {
+      "question": "How do missed payments affect my Experian credit score?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 0.85769,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Missed payments reduce your credit score.",
+      "evidence": [
+        {
+          "score": 0.944,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Regular repayments can improve credit health. Missed payments reduce your credit score."
+        },
+        {
+          "score": 0.59,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian cites having no credit history or no credit use in the past ten years as possible reasons for a missing score."
+        },
+        {
+          "score": 0.604,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian says a default occurs when a lender closes your account because you have missed payments. It usually follows three to six months of missed payments, depending on the lender’s terms."
+        }
+      ]
+    },
+    {
+      "question": "What is credit history according to CRIF?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 2.33738,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+      "text": "Credit history can include repayment records, court judgments and bankruptcies compiled by credit bureaus.",
+      "evidence": [
+        {
+          "score": 0.958,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+          "text": "Credit history can include repayment records, court judgments and bankruptcies compiled by credit bureaus."
+        }
+      ]
+    },
+    {
+      "question": "How does a hard enquiry affect my Experian score?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.13053,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "A lender checking your credit for a loan or card application makes a hard enquiry. This can temporarily lower your credit score.",
+      "evidence": [
+        {
+          "score": 0.895,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "A lender checking your credit for a loan or card application makes a hard enquiry. This can temporarily lower your credit score."
+        },
+        {
+          "score": 0.729,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Hard enquiries happen when a lender checks your credit for a lending decision, such as a loan or card application. Soft enquiries are background checks, for example by an employer before hiring, or a card issuer checking whether you qualify for an offer."
+        },
+        {
+          "score": 0.634,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "A credit inquiry is an institution’s request for credit report information from a credit reporting agency. Experian classifies inquiries as hard or soft."
+        }
+      ]
+    },
+    {
+      "question": "What is the credit utilisation ratio according to Experian?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.67422,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Credit utilisation measures credit used against your total limit. Experian suggests using up to 40% of the limit. Persistently high utilisation can lower your score.",
+      "evidence": [
+        {
+          "score": 0.959,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Credit utilisation measures credit used against your total limit. Experian suggests using up to 40% of the limit. Persistently high utilisation can lower your score."
+        },
+        {
+          "score": 0.596,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian calculates a credit score from factors such as payment history, credit utilisation, credit age and types of account. Payment history and credit utilisation have a high impact, credit age a medium impact and account types a low impact."
+        },
+        {
+          "score": 0.481,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian’s FAQ offers unlimited free credit reports through its website throughout the year."
+        }
+      ]
+    },
+    {
+      "question": "Why do scores differ between credit bureaus according to Equifax?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 7.81306,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Each bureau’s scoring model weights credit behaviour differently. The same loan data can yield different scores.",
+      "evidence": [
+        {
+          "score": 0.946,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Each bureau’s scoring model weights credit behaviour differently. The same loan data can yield different scores."
+        }
+      ]
+    },
+    {
+      "question": "How often is a free credit report available from CIBIL?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.53777,
+      "source": "https://www.cibil.com/faq-brochure",
+      "text": "A free credit report with a score once per calendar year through its website.",
+      "evidence": [
+        {
+          "score": 0.928,
+          "url": "https://www.cibil.com/faq-brochure",
+          "text": "CIBIL offers a free annual credit report with a score once per calendar year through its website."
+        },
+        {
+          "score": 0.664,
+          "url": "https://www.cibil.com/faq-brochure",
+          "text": "CIBIL lets consumers sign up on its website to access a free annual credit report with their score."
+        }
+      ]
+    },
+    {
+      "question": "How often can I get a free Equifax credit report?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.61001,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Equifax offers one free full credit report per calendar year through its consumer portal.",
+      "evidence": [
+        {
+          "score": 0.986,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax offers one free full credit report per calendar year through its consumer portal."
+        },
+        {
+          "score": 0.785,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "You can access your free Equifax credit report directly through its consumer portal, once every calendar year."
+        }
+      ]
+    },
+    {
+      "question": "How do I dispute an error on my Equifax report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 9.15188,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Use Equifax’s dispute resolution form. Equifax verifies disputed records with the lender, whose authorisation is required for corrections.",
+      "evidence": [
+        {
+          "score": 0.966,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Use Equifax’s dispute resolution form. Equifax verifies disputed records with the lender, whose authorisation is required for corrections."
+        },
+        {
+          "score": 0.687,
+          "url": "https://www.equifax.co.in/contact_us/",
+          "text": "Start with Equifax support. If a dispute goes beyond 30 days, contact a Nodal Officer. After seven days without a response, you can approach the Principal Nodal Officer."
+        },
+        {
+          "score": 0.608,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax says a lender that denies credit based on your credit profile must inform you within 30 days and give you a copy of the report it relied on. You can review it and raise a dispute."
+        }
+      ]
+    },
+    {
+      "question": "How do I dispute an error on my CRIF credit report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 5.55889,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+      "text": "To dispute missing or inaccurate information, use CRIF’s grievance portal or email customerservice@crifhighmark.com. Explain the discrepancy and include supporting documentation when writing to CRIF.",
+      "evidence": [
+        {
+          "score": 0.901,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "To dispute missing or inaccurate information, use CRIF’s grievance portal or email customerservice@crifhighmark.com. Explain the discrepancy and include supporting documentation when writing to CRIF."
+        },
+        {
+          "score": 0.828,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF’s grievance portal accepts disputes about missing data and inaccurate data in a Consumer Credit Report."
+        },
+        {
+          "score": 0.676,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "Keep your CRIF credit report reference number handy. Give the specific reason the information is missing or inaccurate, and attach a supporting document when writing by email."
+        }
+      ]
+    },
+    {
+      "question": "How long does it take CIBIL to resolve a credit dispute?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.13361,
+      "source": "https://www.cibil.com/consumer-dispute-resolution",
+      "text": "CIBIL gives a 30-day dispute resolution window from receipt by the bureau or financial institution.",
+      "evidence": [
+        {
+          "score": 0.973,
+          "url": "https://www.cibil.com/consumer-dispute-resolution",
+          "text": "CIBIL gives a 30-day dispute resolution window from receipt by the bureau or financial institution."
+        }
+      ]
+    },
+    {
+      "question": "What is the resolution time for an Experian complaint?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.84515,
+      "source": "https://www.experian.in/wp-content/uploads/sites/27/2023/11/Consumer-Complaint-Redressal-Policy.pdf",
+      "text": "Experian’s grievance policy specifies 30 calendar days to resolve a query or complaint. A dissatisfied customer can escalate the complaint.",
+      "evidence": [
+        {
+          "score": 0.816,
+          "url": "https://www.experian.in/wp-content/uploads/sites/27/2023/11/Consumer-Complaint-Redressal-Policy.pdf",
+          "text": "Experian’s grievance policy specifies 30 calendar days to resolve a query or complaint. A dissatisfied customer can escalate the complaint."
+        }
+      ]
+    },
+    {
+      "question": "How do I escalate a credit complaint at CIBIL?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 9.06187,
+      "source": "https://www.cibil.com/complaints-and-escalations",
+      "text": "CIBIL lists the Nodal Officer at level 2 and the Principal Nodal Officer at level 3. If the issue remains unresolved, level 4 is the RBI Integrated Ombudsman.",
+      "evidence": [
+        {
+          "score": 0.908,
+          "url": "https://www.cibil.com/complaints-and-escalations",
+          "text": "CIBIL lists the Nodal Officer at level 2 and the Principal Nodal Officer at level 3. If the issue remains unresolved, level 4 is the RBI Integrated Ombudsman."
+        }
+      ]
+    },
+    {
+      "question": "Does Equifax decide loan approval?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 5.02045,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Equifax supplies credit information. The lender makes the loan decision.",
+      "evidence": [
+        {
+          "score": 0.99,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax supplies credit information. The lender makes the loan decision."
+        }
+      ]
+    },
+    {
+      "question": "What does CRIF say a credit score is?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.77202,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+      "text": "A credit score is a statistical estimate of a borrower's risk of default based on information reported to the bureau.",
+      "evidence": [
+        {
+          "score": 0.949,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+          "text": "CRIF describes a credit score as a statistical estimate of a borrower’s risk of default based on information reported to the bureau."
+        }
+      ]
+    },
+    {
+      "question": "Can I freeze my Equifax credit report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.07053,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Equifax says a credit report freeze or lock is unavailable in India.",
+      "evidence": [
+        {
+          "score": 0.939,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax says a credit report freeze or lock is unavailable in India."
+        }
+      ]
+    },
+    {
+      "question": "How do I raise a dispute with Experian?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.80568,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "To raise a credit dispute, follow the steps provided in the Experian’s portal, which includes a step-by-step user guide.",
+      "evidence": [
+        {
+          "score": 0.992,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Log in to Experian’s portal, open the Dispute section and raise a dispute about the incorrect information. Experian’s FAQ also links a step-by-step user guide."
+        },
+        {
+          "score": 0.953,
+          "url": "https://www.experian.in/wp-content/uploads/sites/27/2024/10/Experian-India-How-to-raise-a-dispute-guide.pdf",
+          "text": "Use Experian’s dispute page or access disputes through your credit report account. Select the type of error and submit the dispute. Experian’s guide describes an email acknowledgement after submission."
+        },
+        {
+          "score": 0.7,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "If Experian has not responded within 5 days of a dispute, its FAQ says to escalate by writing to the nodal officer at nodal.officer.india@in.experian.com."
+        }
+      ]
+    },
+    {
+      "question": "Does being a guarantor affect my CIBIL score?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.30251,
+      "source": "https://www.cibil.com/faq/understand-your-credit-score-and-report",
+      "text": "A guarantor shares responsibility for repayment. A default by the principal borrower also affects the guarantor’s credit score.",
+      "evidence": [
+        {
+          "score": 0.949,
+          "url": "https://www.cibil.com/faq/understand-your-credit-score-and-report",
+          "text": "A guarantor shares responsibility for repayment. A default by the principal borrower also affects the guarantor’s credit score."
+        }
+      ]
+    },
+    {
+      "question": "Can CRIF change my records without lender approval?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.44541,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+      "text": "CRIF can change credit information only with authorisation from the financial institution concerned.",
+      "evidence": [
+        {
+          "score": 0.858,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF can change credit information only with authorisation from the financial institution concerned."
+        },
+        {
+          "score": 0.613,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF says banks and lenders use your credit score to assess creditworthiness. Missing or inaccurate data on your report might reduce your chances of loan approval."
+        }
+      ]
+    },
+    {
+      "question": "How long does CRIF take to resolve a dispute?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 2.6086,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+      "text": "CRIF or the financial institution takes steps to resolve a credit report dispute within 30 days of the request.",
+      "evidence": [
+        {
+          "score": 0.904,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF or the financial institution takes steps to resolve a credit report dispute within 30 days of the request."
+        }
+      ]
+    },
+    {
+      "question": "What documents are needed for a CRIF dispute?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 4.20836,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+      "text": "Keep your CRIF credit report reference number handy. Give the specific reason the information is missing or inaccurate, and attach a supporting document when writing by email.",
+      "evidence": [
+        {
+          "score": 0.948,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "Keep your CRIF credit report reference number handy. Give the specific reason the information is missing or inaccurate, and attach a supporting document when writing by email."
+        },
+        {
+          "score": 0.624,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF lists customerservice@crifhighmark.com as the email address for credit report disputes and supporting documents."
+        }
+      ]
+    },
+    {
+      "question": "How do I contact CRIF?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.65579,
+      "source": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+      "text": "CRIF lists customerservice@crifhighmark.com as the email address for credit report disputes and supporting documents.",
+      "evidence": [
+        {
+          "score": 0.827,
+          "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+          "text": "CRIF lists customerservice@crifhighmark.com as the email address for credit report disputes and supporting documents."
+        }
+      ]
+    },
+    {
+      "question": "Who can access my Equifax credit report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.70812,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Equifax says only you and authorised users, such as banks where you have applied for credit, can access your credit report. A lender needs your explicit consent first.",
+      "evidence": [
+        {
+          "score": 0.994,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax says only you and authorised users, such as banks where you have applied for credit, can access your credit report. A lender needs your explicit consent first."
+        },
+        {
+          "score": 0.887,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "You can access your free Equifax credit report directly through its consumer portal, once every calendar year."
+        },
+        {
+          "score": 0.776,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax says a credit report freeze or lock is unavailable in India."
+        }
+      ]
+    },
+    {
+      "question": "Why are closed loans still on my Equifax report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.53645,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "An Equifax credit report is a full historical record, so closed loans stay on it. A closed loan with a zero balance and clean repayment history is beneficial.",
+      "evidence": [
+        {
+          "score": 0.923,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "An Equifax credit report is a full historical record, so closed loans stay on it. A closed loan with a zero balance and clean repayment history is beneficial."
+        },
+        {
+          "score": 0.615,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax says lender reporting moves from a fortnightly to a weekly cycle from 1 July 2026. Recent payments and loan closures appear after the lender’s next submission."
+        },
+        {
+          "score": 0.562,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "An Equifax credit report tracks borrowing history supplied by lenders, including current and closed loans."
+        }
+      ]
+    },
+    {
+      "question": "What compensation applies if my Equifax dispute is delayed?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.56216,
+      "source": "https://www.equifax.co.in/help/",
+      "text": "Equifax describes possible compensation of ₹100 per day of delay when dispute resolution exceeds 30 days.",
+      "evidence": [
+        {
+          "score": 0.927,
+          "url": "https://www.equifax.co.in/help/",
+          "text": "Equifax describes possible compensation of ₹100 per day of delay when dispute resolution exceeds 30 days."
+        }
+      ]
+    },
+    {
+      "question": "How do I change my address on my Experian report?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 4.9205,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Approach your bank to change your name, home address, e-mail address or date of birth. Experian cannot change report data without written consent from the lender that supplied it.",
+      "evidence": [
+        {
+          "score": 0.803,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Approach your bank to change your name, home address, e-mail address or date of birth. Experian cannot change report data without written consent from the lender that supplied it."
+        }
+      ]
+    },
+    {
+      "question": "What is credit mix according to Experian?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.71609,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Experian says a balanced credit mix helps boost your credit score. That means secured loans, such as a home loan, alongside unsecured credit, such as a credit card.",
+      "evidence": [
+        {
+          "score": 0.961,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian says a balanced credit mix helps boost your credit score. That means secured loans, such as a home loan, alongside unsecured credit, such as a credit card."
+        }
+      ]
+    },
+    {
+      "question": "When does a default occur according to Experian?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 3.99156,
+      "source": "https://www.experian.in/consumer/faq",
+      "text": "Experian says a default occurs when a lender closes your account because you have missed payments. It usually follows three to six months of missed payments, depending on the lender's terms.",
+      "evidence": [
+        {
+          "score": 0.991,
+          "url": "https://www.experian.in/consumer/faq",
+          "text": "Experian says a default occurs when a lender closes your account because you have missed payments. It usually follows three to six months of missed payments, depending on the lender’s terms."
+        }
+      ]
+    },
+    {
+      "question": "What does the CIBIL score simulator do?",
+      "correct": true,
+      "mode": "local_llm",
+      "seconds": 1.89568,
+      "source": "https://www.cibil.com/contact-us-faq",
+      "text": "The credit score simulator uses your existing report to illustrate how changes such as adding a new credit card could affect your score.",
+      "evidence": [
+        {
+          "score": 0.944,
+          "url": "https://www.cibil.com/contact-us-faq",
+          "text": "The CIBIL Score Simulator uses your existing report to illustrate how changes such as adding a new credit card could affect your score."
+        }
+      ]
+    },
+    {
+      "question": "How do I dispute a duplicate enquiry with CIBIL?",
+      "correct": true,
+      "mode": "fallback",
+      "seconds": 3.5776,
+      "source": "https://www.cibil.com/contact-us-faq",
+      "text": "CIBIL accepts online disputes for inaccurate or duplicate enquiries. A single dispute can cover several fields across your report.",
+      "evidence": [
+        {
+          "score": 0.965,
+          "url": "https://www.cibil.com/contact-us-faq",
+          "text": "CIBIL accepts online disputes for inaccurate or duplicate enquiries. A single dispute can cover several fields across your report."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cibil-contact-us-faq",
+    "bureau": "cibil",
+    "title": "Contact Us FAQ's | CIBIL",
+    "url": "https://www.cibil.com/contact-us-faq",
+    "note": "Checked 2026-12-29: automated fetch returns HTTP 403. Reviewed summary kept; add more with --manual."
+  },
+  {
+    "id": "cibil-understand-your-credit-score-and-report",
+    "bureau": "cibil",
+    "title": "FAQs – Understand Your Credit Score and Report | CIBIL",
+    "url": "https://www.cibil.com/faq/understand-your-credit-score-and-report"
+  },
+  {
+    "id": "cibil-faq-brochure",
+    "bureau": "cibil",
+    "title": "Understanding CIBIL: Functions, Product and Service | CIBIL",
+    "url": "https://www.cibil.com/faq-brochure"
+  },
+  {
+    "id": "cibil-credit-score-and-loan-basics",
+    "bureau": "cibil",
+    "title": "FAQs – Credit Score and Loan Basics | CIBIL",
+    "url": "https://www.cibil.com/faq/credit-score-and-loan-basics"
+  },
+  {
+    "id": "cibil-consumer-dispute-resolution",
+    "bureau": "cibil",
+    "title": "Consumer Dispute Resolution | CIBIL",
+    "url": "https://www.cibil.com/consumer-dispute-resolution"
+  },
+  {
+    "id": "cibil-complaints-and-escalations",
+    "bureau": "cibil",
+    "title": "CIBIL Complaints and Escalations | CIBIL",
+    "url": "https://www.cibil.com/complaints-and-escalations"
+  },
+  {
+    "id": "experian-faq",
+    "bureau": "experian",
+    "title": "Frequently Asked Questions | India Consumer",
+    "url": "https://www.experian.in/consumer/faq"
+  },
+  {
+    "id": "experian-home",
+    "bureau": "experian",
+    "title": "Experian India | Consumer Services",
+    "url": "https://www.experian.in/"
+  },
+  {
+    "id": "experian-consumer-complaint-redressal-policy",
+    "bureau": "experian",
+    "title": "Consumer Grievance Redressal Policy",
+    "url": "https://www.experian.in/wp-content/uploads/sites/27/2023/11/Consumer-Complaint-Redressal-Policy.pdf"
+  },
+  {
+    "id": "experian-experian-india-how-to-raise-a-dispute-guide",
+    "bureau": "experian",
+    "title": "Experian-Credit-Report_Dispute-Guide_21.04.25",
+    "url": "https://www.experian.in/wp-content/uploads/sites/27/2024/10/Experian-India-How-to-raise-a-dispute-guide.pdf"
+  },
+  {
+    "id": "experian-contact-us",
+    "bureau": "experian",
+    "title": "Contact Us | India Consumer",
+    "url": "https://www.experian.in/contact-us/"
+  },
+  {
+    "id": "equifax-help",
+    "bureau": "equifax",
+    "title": "FAQ's | Equifax",
+    "url": "https://www.equifax.co.in/help/"
+  },
+  {
+    "id": "equifax-home",
+    "bureau": "equifax",
+    "title": "Home | Equifax India",
+    "url": "https://www.equifax.co.in/"
+  },
+  {
+    "id": "equifax-free-credit-report",
+    "bureau": "equifax",
+    "title": "Free Credit Report | Support | Equifax",
+    "url": "https://www.equifax.co.in/support/free-credit-report"
+  },
+  {
+    "id": "equifax-consumer-grievance-redressal",
+    "bureau": "equifax",
+    "title": "Customer Grievance Redressal | Support | Equifax",
+    "url": "https://www.equifax.co.in/support/consumer-grievance-redressal"
+  },
+  {
+    "id": "equifax-contact_us",
+    "bureau": "equifax",
+    "title": "Contact Us | Equifax India",
+    "url": "https://www.equifax.co.in/contact_us/"
+  },
+  {
+    "id": "crif-disputemain",
+    "bureau": "crif",
+    "title": "CRIF-Grievance Portal",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action"
+  },
+  {
+    "id": "crif-fnq",
+    "bureau": "crif",
+    "title": "CRIF F&Q",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action"
+  },
+  {
+    "id": "crif-b2cportal",
+    "bureau": "crif",
+    "title": "Check Personal Credit Score | Free Credit Report in India - CRIF",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/B2CPortal.action"
+  },
+  {
+    "id": "crif-workflow",
+    "bureau": "crif",
+    "title": "Dispute workflow chart",
+    "url": "https://www.crifhighmark.com/media/6698/dispute-workflow-chart.pdf",
+    "note": "Checked 2026-12-29: redirects to crifscore.com, outside the approved domains. No snapshot."
+  },
+  {
+    "id": "crif-rebuild",
+    "bureau": "crif",
+    "title": "Rebuild credit score",
+    "url": "https://www.crifhighmark.com/blog/rebuild-credit-score",
+    "note": "Checked 2026-12-29: redirects to crifscore.com, outside the approved domains. No snapshot.",
+    "enabled": false
+  }
+]

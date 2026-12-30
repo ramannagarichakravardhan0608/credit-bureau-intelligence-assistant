@@ -1,0 +1,12 @@
+streamlit>=1.51,<2
+sentence-transformers>=5.1,<7
+transformers>=4.48,<6
+huggingface-hub>=0.28,<3
+torch>=2.6,<3
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+requests>=2.32.4,<3
+beautifulsoup4>=4.13,<5
+pypdf>=6.1,<7
+python-dotenv>=1.1,<2
+pytest>=8,<10

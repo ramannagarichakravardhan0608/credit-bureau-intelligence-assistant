@@ -1,0 +1,217 @@
+{
+  "cibil-contact-us-faq": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/contact-us-faq",
+    "passages": {
+      "What is an enquiry on a credit report?": "An enquiry records a lender’s request for your CIBIL report. It does not mean you took out a loan.",
+      "How can I dispute duplicate credit enquiries?": "CIBIL accepts online disputes for inaccurate or duplicate enquiries. A single dispute can cover several fields across your report.",
+      "What is the score simulator?": "The CIBIL Score Simulator uses your existing report to illustrate how changes such as adding a new credit card could affect your score."
+    }
+  },
+  "cibil-understand-your-credit-score-and-report": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/faq/understand-your-credit-score-and-report",
+    "passages": {
+      "What is a credit report? What does a CIR contain?": "A CIBIL credit report, also called a Credit Information Report (CIR), records repayments across lenders and loans over time. It includes credit accounts, balances, payment history and enquiries.",
+      "Does a credit report include savings or investments?": "CIBIL excludes savings, investments and fixed deposits from its credit report.",
+      "What is a credit score? What is the score range and a good score?": "A CIBIL score summarises credit history in three digits, from 300 to 900. CIBIL generally considers a score above 700 good.",
+      "Does being a loan guarantor affect my credit score?": "A guarantor shares responsibility for repayment. A default by the principal borrower also affects the guarantor’s credit score."
+    }
+  },
+  "cibil-faq-brochure": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/faq-brochure",
+    "passages": {
+      "How is my credit score calculated? What factors affect it?": "CIBIL bases its score mainly on repayment history, credit utilisation, the age of your credit accounts and credit enquiries.",
+      "How often can I get a free credit report?": "CIBIL offers a free annual credit report with a score once per calendar year through its website.",
+      "Why should I check my credit report regularly?": "Checking your CIBIL score and report regularly helps you monitor credit health and spot errors.",
+      "How do missed loan payments affect my credit score?": "Late, partial and missed payments can lower a CIBIL score. The payment history reflects how consistently dues were paid.",
+      "Do multiple loan applications affect my credit score?": "A lender checking your CIBIL report for new credit can have a small impact on your score. Frequent applications in a short period can hurt it.",
+      "How do I check my credit score and get my report?": "CIBIL lets consumers sign up on its website to access a free annual credit report with their score.",
+      "How long is payment history shown on a CIBIL report?": "CIBIL describes 36 months of payment history in the credit report. Open and closed accounts, credit enquiries and employment information are also included."
+    }
+  },
+  "cibil-credit-score-and-loan-basics": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/faq/credit-score-and-loan-basics",
+    "passages": {
+      "What is a credit bureau? What does CIBIL do?": "TransUnion CIBIL is a credit bureau. It collects loan and credit card payment records from lenders to produce credit reports and scores.",
+      "How can I improve my credit score and build good credit history?": "CIBIL recommends paying on time, keeping balances low, applying for credit sparingly and maintaining a mix of secured and unsecured borrowing. Review your credit history regularly.",
+      "How do late payments or missed loan repayments affect credit?": "Lenders view late payments negatively. Missed payments on a joint or guaranteed account can also limit your access to credit.",
+      "How should I manage credit utilisation?": "CIBIL advises keeping balances low and limiting how much of your available credit you use."
+    }
+  },
+  "cibil-consumer-dispute-resolution": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/consumer-dispute-resolution",
+    "passages": {
+      "How do I raise a dispute to correct an error in my credit report?": "Review your latest CIBIL report, identify the error and raise a dispute through CIBIL’s dispute resolution service. Sign in to track its status. Corrections are free.",
+      "How long does a credit dispute take to resolve?": "CIBIL gives a 30-day dispute resolution window from receipt by the bureau or financial institution.",
+      "Can the bureau change or delete incorrect records without lender approval?": "CIBIL needs confirmation from the bank or financial institution before adding, changing or deleting credit information.",
+      "When will a loan payment appear on my credit report?": "Recent loan or card payments typically appear on a CIBIL report in 15 to 30 days. CIBIL suggests raising a dispute if a payment is still missing after 30 days."
+    }
+  },
+  "cibil-complaints-and-escalations": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.cibil.com/complaints-and-escalations",
+    "passages": {
+      "How do I escalate a credit complaint or grievance?": "CIBIL lists the Nodal Officer at level 2 and the Principal Nodal Officer at level 3. If the issue remains unresolved, level 4 is the RBI Integrated Ombudsman.",
+      "How is the dispute resolution deadline split?": "Of the 30 days for a standard dispute, CIBIL allocates 21 days to the credit institution and nine to the bureau.",
+      "How do I file a credit complaint or contact consumer support?": "CIBIL lists its consumer complaints helpline at 1800 209 0209, Monday to Saturday from 10 am to 6 pm. It also accepts concerns by email at CIBILinfo@transunion.com."
+    }
+  },
+  "experian-faq": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.experian.in/consumer/faq",
+    "passages": {
+      "What is a credit report? What does it contain?": "An Experian credit report covers identifying details, credit accounts, balances, payment history, lender enquiries and bankruptcy information.",
+      "What is a credit score and its range?": "Experian describes a credit score as a three-digit estimate of the likelihood of obtaining credit. Scores range from 300 to 900.",
+      "What is a hard credit enquiry and does it lower my credit score?": "A lender checking your credit for a loan or card application makes a hard enquiry. This can temporarily lower your credit score.",
+      "What is a credit utilisation ratio? How much of my limit should I use?": "Credit utilisation measures credit used against your total limit. Experian suggests using up to 40% of the limit. Persistently high utilisation can lower your score.",
+      "How often can I get a free credit report?": "Experian’s FAQ offers unlimited free credit reports through its website throughout the year.",
+      "Why do I have no credit score?": "Experian cites having no credit history or no credit use in the past ten years as possible reasons for a missing score.",
+      "How long do enquiries stay on a credit report?": "Experian lists lender enquiries from the past two years in a credit report.",
+      "How do I dispute an account that is not mine?": "To dispute an account that is not yours, raise a dispute in Experian’s portal and identify the account you do not recognise.",
+      "What is the difference between a hard and soft credit inquiry?": "Hard enquiries happen when a lender checks your credit for a lending decision, such as a loan or card application. Soft enquiries are background checks, for example by an employer before hiring, or a card issuer checking whether you qualify for an offer.",
+      "How do missed loan payments affect my credit score? How can I improve it?": "Regular repayments can improve credit health. Missed payments reduce your credit score.",
+      "What factors affect my credit score? How is it calculated?": "Experian calculates a credit score from factors such as payment history, credit utilisation, credit age and types of account. Payment history and credit utilisation have a high impact, credit age a medium impact and account types a low impact.",
+      "What is credit mix? Do secured and unsecured loans affect my credit score?": "Experian says a balanced credit mix helps boost your credit score. That means secured loans, such as a home loan, alongside unsecured credit, such as a credit card.",
+      "Does credit age or a long credit history affect my credit score?": "Experian says a long credit history works well for your credit score because it shows lenders your repayment pattern over time.",
+      "How is a credit history established?": "A credit history is established when you take your first credit card or loan. The lender then shares your credit information with the bureaus.",
+      "Does a credit score alone decide loan approval?": "Experian says credit scores are only one factor in a lending decision. Lenders also look at your credit history, payment history, income and overall financial situation.",
+      "How does a higher credit score help me get a loan or better interest rate?": "Experian says a higher credit score can bring preferential pricing and interest rate discounts, and more power to negotiate loan rates.",
+      "How do I change my name, home address, e-mail or date of birth on my credit report?": "Approach your bank to change your name, home address, e-mail address or date of birth. Experian cannot change report data without written consent from the lender that supplied it.",
+      "Can the bureau change or delete credit report data without lender approval?": "Experian is not authorised to amend or change credit report data without the specific written consent of the lender who provided it.",
+      "What is a loan default? When does a default occur?": "Experian says a default occurs when a lender closes your account because you have missed payments. It usually follows three to six months of missed payments, depending on the lender’s terms.",
+      "How do I raise a dispute to correct an error in my credit report?": "Log in to Experian’s portal, open the Dispute section and raise a dispute about the incorrect information. Experian’s FAQ also links a step-by-step user guide.",
+      "How do I correct wrong days past due, account status or balance?": "Raise a dispute in the Dispute section of Experian’s portal and mention the account showing the incorrect days past due, status or balance.",
+      "What is a credit inquiry or enquiry?": "A credit inquiry is an institution’s request for credit report information from a credit reporting agency. Experian classifies inquiries as hard or soft.",
+      "What if the credit bureau does not respond to my dispute? Who do I write to or escalate to?": "If Experian has not responded within 5 days of a dispute, its FAQ says to escalate by writing to the nodal officer at nodal.officer.india@in.experian.com.",
+      "Is my name, address or date of birth used to calculate my credit score?": "Experian says identifying information, such as your name, address and date of birth, is only used to identify you. It is not used in calculating credit scores.",
+      "What if an account is missing from my credit report?": "If an account is not reflecting in your Experian report, raise a dispute in the Dispute section of its portal and mention the missing account.",
+      "Can a lender check my credit report without my permission?": "Experian says that when you apply for a loan, you authorise the lender to ask for a copy of your credit report. A card issuer may make a soft enquiry without your permission to see if you qualify for an offer."
+    }
+  },
+  "experian-home": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.experian.in/",
+    "passages": {
+      "What factors affect my credit score? How is it calculated?": "Experian lists payment history, active and inactive loans, loan duration and credit mix among the factors affecting your credit score.",
+      "How do I monitor changes to my credit report?": "Experian provides alerts for changes to your credit report and a score simulator to explore the possible effects of different actions."
+    }
+  },
+  "experian-consumer-complaint-redressal-policy": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.experian.in/wp-content/uploads/sites/27/2023/11/Consumer-Complaint-Redressal-Policy.pdf",
+    "passages": {
+      "How long does it take to resolve a credit complaint or grievance?": "Experian’s grievance policy specifies 30 calendar days to resolve a query or complaint. A dissatisfied customer can escalate the complaint.",
+      "How do I file a credit complaint or raise a grievance?": "For a first-level complaint, Experian lists its consumer portal, telephone support, email and in-person visits. A Nodal Officer handles level 2."
+    }
+  },
+  "experian-experian-india-how-to-raise-a-dispute-guide": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.experian.in/wp-content/uploads/sites/27/2024/10/Experian-India-How-to-raise-a-dispute-guide.pdf",
+    "passages": {
+      "How can I raise a credit report dispute and correct errors?": "Use Experian’s dispute page or access disputes through your credit report account. Select the type of error and submit the dispute. Experian’s guide describes an email acknowledgement after submission."
+    }
+  },
+  "experian-contact-us": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.experian.in/contact-us/",
+    "passages": {
+      "How can I contact consumer support for my credit report?": "Experian India lists Consumer.Support@in.experian.com as its consumer support contact."
+    }
+  },
+  "equifax-help": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.equifax.co.in/help/",
+    "passages": {
+      "What is a credit report? What does it contain?": "An Equifax credit report tracks borrowing history supplied by lenders, including current and closed loans.",
+      "What is a credit bureau or credit information company (CIC)? Who licenses or regulates a credit bureau?": "Equifax describes a credit bureau as an RBI-licensed organisation combining identity and borrowing records from lenders.",
+      "Does the credit bureau decide loan approval?": "Equifax supplies credit information. The lender makes the loan decision.",
+      "Why do credit scores differ between bureaus?": "Each bureau’s scoring model weights credit behaviour differently. The same loan data can yield different scores.",
+      "How often can I get a free credit report?": "Equifax offers one free full credit report per calendar year through its consumer portal.",
+      "How do I correct an error or dispute my credit report?": "Use Equifax’s dispute resolution form. Equifax verifies disputed records with the lender, whose authorisation is required for corrections.",
+      "How do I improve my credit score and maintain good credit history?": "Equifax recommends timely repayments, low credit utilisation, automatic payments and regular report checks.",
+      "What are buy now pay later (BNPL) loans? How do they impact my credit score?": "Buy now, pay later (BNPL) is short-term financing, often for online purchases. Equifax says BNPL is reported to bureaus as a consumer loan, and defaulting on it hurts your credit score.",
+      "Can I freeze or lock my credit report?": "Equifax says a credit report freeze or lock is unavailable in India.",
+      "What compensation is available for a delayed credit dispute?": "Equifax describes possible compensation of ₹100 per day of delay when dispute resolution exceeds 30 days.",
+      "How often is my credit report updated?": "Equifax says lender reporting moves from a fortnightly to a weekly cycle from 1 July 2026. Recent payments and loan closures appear after the lender’s next submission.",
+      "Who can access my credit report?": "Equifax says only you and authorised users, such as banks where you have applied for credit, can access your credit report. A lender needs your explicit consent first.",
+      "How do I get my free credit report?": "You can access your free Equifax credit report directly through its consumer portal, once every calendar year.",
+      "How long does it take to resolve a credit dispute?": "Equifax says bureaus and lenders must resolve consumer disputes within 30 days of receipt under RBI guidelines.",
+      "I paid my EMI. Why has my credit report not updated yet?": "Lenders report in batches, so a recent EMI payment does not show in real time. It appears on your Equifax report after your lender submits its next scheduled data file.",
+      "Why are old closed loans still on my credit report?": "An Equifax credit report is a full historical record, so closed loans stay on it. A closed loan with a zero balance and clean repayment history is beneficial.",
+      "What happens if a lender rejects or denies my application due to my credit report?": "Equifax says a lender that denies credit based on your credit profile must inform you within 30 days and give you a copy of the report it relied on. You can review it and raise a dispute.",
+      "Will my credit score improve immediately after I pay off or settle a defaulted account?": "Not immediately, according to Equifax. Settling a default stops further damage, but the record of the default remains. Consistent, timely payments gradually rebuild your score.",
+      "What factors affect my credit score? How is it calculated?": "Equifax says a credit score reflects long-term financial behaviour. It is calculated using factors like payment history length, frequency of delays and severity of defaults.",
+      "What happens after I raise a dispute? What does Under Dispute mean?": "Equifax tags the account as “Under Dispute” and verifies the data with the lender. It can change the data only after the lender authorises the correction.",
+      "Why is my credit report not updating when I have no active loans?": "Equifax says that if you have no active credit, your report will not update because there is no new payment activity to record."
+    }
+  },
+  "equifax-home": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.equifax.co.in/",
+    "passages": {
+      "Does checking my own credit report hurt my score?": "Equifax says that checking your own credit report does not harm your credit."
+    }
+  },
+  "equifax-free-credit-report": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.equifax.co.in/support/free-credit-report",
+    "passages": {
+      "How can I get a free credit report offline?": "Equifax offers an offline request process if you still cannot get a free report online after raising a complaint. Its support team validates the request and shares the report within seven days."
+    }
+  },
+  "equifax-consumer-grievance-redressal": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.equifax.co.in/support/consumer-grievance-redressal",
+    "passages": {
+      "How long does it take to resolve a credit dispute or grievance?": "Equifax lists 30 days for dispute resolution. If a grievance remains unaddressed for 30 days after registration, the consumer may approach the Reserve Bank Ombudsman.",
+      "What types of credit report errors can I dispute?": "Equifax accepts disputes about account ownership, balances, account status and other report fields.",
+      "How do I file a credit complaint or raise a grievance?": "Equifax lists the support team at 1800 209 3247 and ecissupport@equifax.com as the first level for consumer grievances."
+    }
+  },
+  "equifax-contact_us": {
+    "retrieved": "2026-12-29",
+    "url": "https://www.equifax.co.in/contact_us/",
+    "passages": {
+      "How do I escalate a credit dispute or complaint?": "Start with Equifax support. If a dispute goes beyond 30 days, contact a Nodal Officer. After seven days without a response, you can approach the Principal Nodal Officer.",
+      "How can I contact credit report consumer support?": "Equifax India’s consumer support contacts for complaints are ecissupport@equifax.com and the toll-free number 1-800-209-3247."
+    }
+  },
+  "crif-disputemain": {
+    "retrieved": "2026-12-29",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/disputeMain.action",
+    "passages": {
+      "How do I raise a dispute about my credit report? How do I submit or start a dispute? How do I dispute an error? How do I correct a credit report error?": "To dispute missing or inaccurate information, use CRIF’s grievance portal or email customerservice@crifhighmark.com. Explain the discrepancy and include supporting documentation when writing to CRIF.",
+      "How long does a credit dispute take to resolve?": "CRIF or the financial institution takes steps to resolve a credit report dispute within 30 days of the request.",
+      "Can the bureau change credit information without lender approval?": "CRIF can change credit information only with authorisation from the financial institution concerned.",
+      "What if a dispute is not resolved or the requested change is not made? Will I be told the outcome?": "CRIF informs you when the requested change has been made. If it is not made, CRIF explains the actions taken and their dates, and you can then contact the financial institution directly.",
+      "Why is an accurate credit report and credit score important to lenders?": "CRIF says banks and lenders use your credit score to assess creditworthiness. Missing or inaccurate data on your report might reduce your chances of loan approval.",
+      "What types of credit report errors can I dispute?": "CRIF’s grievance portal accepts disputes about missing data and inaccurate data in a Consumer Credit Report.",
+      "What documents or information are needed for a credit dispute? What should I attach to a dispute?": "Keep your CRIF credit report reference number handy. Give the specific reason the information is missing or inaccurate, and attach a supporting document when writing by email.",
+      "How can I contact consumer support for my credit report?": "CRIF lists customerservice@crifhighmark.com as the email address for credit report disputes and supporting documents.",
+      "Can I raise a credit dispute by post or in writing?": "If the online and email options do not work, CRIF accepts a written dispute by post at 3rd Floor, Phoenix Paragon Plaza, L.B.S Marg, Kurla (West), Mumbai 400070."
+    }
+  },
+  "crif-fnq": {
+    "retrieved": "2026-12-29",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/fnq.action",
+    "passages": {
+      "What is a credit report and what does it contain?": "A CRIF credit report describes a borrower’s credit profile. It includes identifying information, credit accounts, whether payments are overdue and recent credit enquiries.",
+      "What is a credit score?": "CRIF describes a credit score as a statistical estimate of a borrower’s risk of default based on information reported to the bureau.",
+      "What is credit history?": "Credit history can include repayment records, court judgments and bankruptcies compiled by credit bureaus.",
+      "What is a loan default?": "A default occurs when a borrower fails to make a payment as agreed.",
+      "How can I get a free credit report?": "The CRIF report portal allows a choice between an instant paid report and a free option. Authentication is required to download the report.",
+      "Is a credit report dispute free?": "CRIF’s FAQ says there is no charge to dispute information in your credit profile."
+    }
+  },
+  "crif-b2cportal": {
+    "retrieved": "2026-12-29",
+    "url": "https://cir.crifhighmark.com/Inquiry/B2C/B2CPortal.action",
+    "passages": {
+      "Why do lenders check a credit score?": "CRIF describes a three-digit credit score as a way for lenders to assess the risk of lending money."
+    }
+  }
+}

@@ -1,0 +1,230 @@
+/* Shared palette and the two Streamlit surfaces */
+:root {
+  --ink:#112d43; --text:#2c4558; --muted:#5f7382; --line:#dbe5e9;
+  --mint:#e2f6f0; --accent:#087665; --canvas:#f6f9fa;
+  --interface: -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+.stApp, [data-testid="stHeader"], [data-testid="stBottom"] > div {background:var(--canvas)}
+.stApp {font-family:var(--interface)}
+.stMainBlockContainer, [data-testid="stBottomBlockContainer"] {
+  max-width:1036px; margin-inline:auto; padding-inline:clamp(1.6rem,4.7vw,4.5rem);
+}
+.stMainBlockContainer {padding-top:3.9rem; padding-bottom:2.8rem}
+[data-testid="stBottomBlockContainer"] {padding-top:12px; padding-bottom:23px}
+.stMain:has([data-testid="stBottom"] [data-testid="stChatInput"]) .stMainBlockContainer {padding-bottom:5.8rem}
+.stMain [data-testid="stVerticalBlock"] {gap:16px}
+.stApp button p, .stApp textarea, .stApp [data-testid="stHtml"] {font-family:var(--interface)}
+.stApp button:focus-visible, .stApp a:focus-visible {outline:3px solid #23b2a2; outline-offset:3px}
+.glyph {width:1.15rem; height:1.15rem; vertical-align:middle; display:inline-block; flex-shrink:0;
+  background:currentColor; -webkit-mask:var(--glyph) center/contain no-repeat; mask:var(--glyph) center/contain no-repeat}
+a.cite {color:var(--accent)!important; font-weight:550; text-decoration:none; overflow-wrap:anywhere}
+a.cite:hover {text-decoration:underline; text-underline-offset:3px}
+.cite .glyph {width:14px; height:14px; margin-top:-2px}
+
+/* Source and scope controls */
+[data-testid="stSidebar"] {background:#112b40; color:#f7fbfc; border-right:0}
+[data-testid="stSidebarUserContent"] {padding:0 6px 24px}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap:6px}
+.brand {display:flex; gap:13px; align-items:center; font-size:20px; line-height:1.25; font-weight:720;
+  letter-spacing:-.55px; margin:4px 0 22px; color:#fff}
+.brand small {display:block; font-size:13px; font-weight:450; letter-spacing:.1px; color:#b5cad7; margin-top:2px}
+.mark {width:44px; height:44px; display:grid; place-items:center; border-radius:14px;
+  background:linear-gradient(140deg,#aaf1d8,#56cebb); color:#0c3a43}
+.mark .glyph {width:30px; height:30px; stroke-width:1.9}
+[data-testid="stSidebar"] button[kind="primary"] {
+  border:1px solid #8ee4cc; border-radius:11px; color:#0b343b; background:#84e1c6;
+  min-height:46px; gap:7px; transition:background .15s ease;
+}
+[data-testid="stSidebar"] button[kind="primary"] p {font-size:14px; font-weight:650; color:#0b343b}
+[data-testid="stSidebar"] button[kind="primary"]:hover {background:#a3efda}
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] {margin-top:19px}
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+  font-family:var(--interface); color:#dae8f0; font-size:13px; font-weight:600;
+}
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+  border:1px solid #426074; border-radius:10px; background:#1b394f; min-height:46px; color:#f5fbfd;
+}
+[data-testid="stSidebar"] [data-baseweb="select"] [data-baseweb="tag"] {background:#95e5d1; color:#0b343b}
+[data-testid="stSidebar"] [data-baseweb="select"]:focus-within > div {border-color:#84e1c6}
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] input {font-size:14px}
+.library {margin-top:22px; border-top:1px solid #304c60; padding:24px 0 9px;
+  display:flex; align-items:center; gap:9px; color:#eaf3f8; font-weight:630; font-size:14px}
+.library .glyph,.model .glyph {color:#87d9c8}
+[data-testid="stSidebar"] [data-testid="stExpander"] details {
+  color:#dfebf2; background:transparent; border:0; border-radius:9px; box-shadow:none;
+}
+[data-testid="stSidebar"] [data-testid="stExpander"] details[open],
+[data-testid="stSidebar"] [data-testid="stExpander"] summary:hover {background:#1a3a50}
+[data-testid="stSidebar"] [data-testid="stExpander"] summary {
+  padding:10px 6px; min-height:43px; border-radius:9px; color:#c3d6e4;
+}
+[data-testid="stSidebar"] summary p {
+  display:flex; align-items:center; gap:10px; font:500 13.5px/1.5 var(--interface); color:#deebf3;
+}
+[data-testid="stSidebar"] summary p::before {content:""; width:8px; height:8px; flex:none;
+  border-radius:3px; background:var(--bullet); box-shadow:0 0 0 4px rgb(255 255 255 / 5%); margin:0 3px}
+.st-key-source-cibil {--bullet:#63d7c5}
+.st-key-source-experian {--bullet:#90baff}
+.st-key-source-equifax {--bullet:#ffa984}
+.st-key-source-crif {--bullet:#c3abfe}
+[data-testid="stSidebar"] [data-testid="stExpanderDetails"] {padding:0 12px 5px}
+.src {padding:9px 0; border-top:1px solid #345469; font-size:12px; line-height:1.55; color:#aac6d6}
+.src a.cite {font-size:13px; color:#a3ebd9!important; font-weight:500}
+.off {color:#ffcb98}
+.st-key-engine {margin-top:24px; border-top:1px solid #304c60; padding:19px 4px 0}
+.model {display:flex; align-items:center; gap:9px; font-size:13px; color:#e6f5f8}
+.status {margin:6px 0 0 27px; color:#aec5d4; font-size:12px; line-height:1.6; overflow-wrap:anywhere}
+
+/* Page header and the start of a new conversation */
+.st-key-masthead {padding-bottom:6px}
+.page-title {display:flex; align-items:center; gap:10px; font-size:19px; font-weight:680;
+  letter-spacing:-.4px; color:var(--ink); line-height:1.45}
+.page-title .glyph {width:22px; height:22px; color:var(--accent)}
+.st-key-masthead button {background:transparent; color:#506779; border:0; padding:6px 0 6px 6px; gap:5px}
+.st-key-masthead button p {font-size:13px; font-weight:500}
+.st-key-masthead button:hover {background:transparent; color:var(--accent)}
+.st-key-welcome {
+  container-type:inline-size; background:linear-gradient(115deg,#eaf8f5 5%,#def5ee 56%,#d3f1eb);
+  border:1px solid #c9e8e1; border-radius:23px; padding:24px 34px 31px;
+}
+.st-key-welcome [data-testid="stVerticalBlock"] {gap:13px}
+.hero {display:flex; align-items:center; position:relative; min-height:192px}
+.intro {position:relative; z-index:1; width:64%; padding:5px 0}
+.coverage {display:flex; align-items:center; gap:7px; color:#11685d; font-size:13px;
+  font-weight:600; letter-spacing:.04px; line-height:1.45}
+.coverage span {color:#4b978c}
+.coverage .glyph {width:17px; height:17px}
+.hero h1 {font:690 clamp(32px,4.8cqw,45px)/1.12 var(--interface); letter-spacing:-1.25px;
+  color:#102e43; padding:0; margin:14px 0 12px; text-wrap:balance}
+.hero em {color:#0a7867; font-style:normal}
+.hero p {font-size:16px; line-height:1.58; color:#425f69; max-width:445px; margin:0}
+.art {position:absolute; right:-2.5%; top:0; width:41%; height:100%; pointer-events:none}
+.art > img {width:100%; height:100%; display:block; object-fit:contain}
+.stApp [data-testid="stChatInput"] {
+  background:white; border-radius:16px; border:1px solid #c4d9d7;
+  box-shadow:0 6px 18px #154b4510,0 2px 4px #103d3708;
+}
+.stApp [data-testid="stChatInput"] > div {background:white; border:0; border-radius:16px; padding:7px}
+.stApp [data-testid="stChatInput"]:focus-within {border-color:#168878; box-shadow:0 0 0 3px #13968223}
+.stApp [data-testid="stChatInput"] textarea {font:400 16px/1.55 var(--interface); color:var(--ink)}
+.stApp [data-testid="stChatInput"] textarea::placeholder {color:#607886; opacity:1}
+.stApp [data-testid="stChatInput"] button {
+  color:white; background:var(--accent); border-radius:12px; min-width:39px; min-height:39px;
+}
+.stApp [data-testid="stChatInput"] button:disabled {color:#f0faf8; background:#388d81; opacity:1}
+.stApp [data-testid="stChatInput"] button:not(:disabled):hover {background:#075f55}
+
+/* Starter questions and keyboard-accessible tabs */
+.st-key-starters {margin-top:14px}
+.suggest-heading {font:670 19px/1.4 var(--interface); color:var(--ink);
+  letter-spacing:-.38px; padding:0; margin:0}
+.st-key-starters [role="tablist"] {gap:27px}
+.st-key-starters [role="tab"] {padding:0 1px 9px; color:var(--muted); height:36px}
+.st-key-starters [role="tab"] p {font-size:14px; font-weight:550}
+.st-key-starters [role="tab"][aria-selected="true"] {color:var(--accent)}
+.st-key-starters [role="tab"][aria-selected="true"] p {font-weight:660}
+.st-key-starters [role="tabpanel"] [data-testid="stVerticalBlock"] {gap:10px}
+.st-key-starters .stButton button {
+  min-height:62px; padding:12px 19px; justify-content:flex-start; text-align:left; gap:13px;
+  border:1px solid var(--line); border-radius:13px; background:#fff; color:var(--ink);
+  box-shadow:0 1px 3px #1e3c4904; transition:background .18s,border-color .18s,box-shadow .18s;
+}
+.st-key-starters .stButton button > div,
+.st-key-starters .stButton button > div > span {justify-content:flex-start; text-align:left; gap:13px; width:100%}
+.st-key-starters .stButton button span:has(> [data-testid="stIconMaterial"]) {
+  flex:0 0 34px; width:34px; height:34px;
+}
+.st-key-starters .stButton button p {font-size:15px; line-height:1.45; white-space:normal;
+  font-weight:500; color:inherit}
+.st-key-starters .stButton button [data-testid="stIconMaterial"] {
+  color:var(--accent); background:#e7f6f1; font-size:20px; width:34px; height:34px; flex-shrink:0;
+  display:inline-grid; place-items:center; border-radius:10px;
+}
+.st-key-starters .stButton button::after {content:""; display:block; margin-left:auto; flex:none;
+  width:17px; height:17px; background:no-repeat center / contain
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%235a7683' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 14 14 4M4 4h10v10'/%3E%3C/svg%3E");
+}
+.st-key-starters .stButton button:hover {border-color:#70bdaf; background:#fafffe;
+  color:var(--accent); box-shadow:0 3px 9px #15574a0a}
+.privacy {display:flex; align-items:center; justify-content:center; gap:7px;
+  color:#5e7380; font-size:12.5px; line-height:1.6; padding-top:5px}
+.privacy .glyph {height:15px; width:15px}
+
+/* Conversation cards and comparisons */
+.ask {display:flex; justify-content:flex-end; margin-top:8px}
+.ask div {border-radius:18px 18px 4px 18px; background:#153b52; color:white;
+  max-width:78%; padding:12px 18px; font-size:15.5px; line-height:1.55; overflow-wrap:anywhere}
+.cards {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr)); gap:14px}
+.card {display:flex; flex-direction:column; min-width:0; gap:15px; padding:21px 23px; background:white;
+  border:1px solid var(--line); border-radius:17px; box-shadow:0 2px 5px #10374804}
+.card-head,.foot {display:flex; align-items:center; justify-content:space-between; gap:8px 18px; flex-wrap:wrap}
+.card h2 {display:flex; align-items:center; gap:9px; margin:0; padding:0; color:var(--ink);
+  font:660 16px/1.4 var(--interface); letter-spacing:-.2px}
+.card h2 .glyph {color:var(--accent)}
+.card p {color:var(--text); margin:0; font-size:16px; line-height:1.7; overflow-wrap:anywhere; max-width:77ch}
+.card .byline {color:var(--muted); font-size:12px; line-height:1.5}
+.foot {padding-top:14px; margin-top:auto; border-top:1px solid #e1ebee; font-size:13.5px; line-height:1.5}
+.foot time {color:var(--muted); font-size:12px}
+.note, .card.none {border-radius:15px; border:1px solid #e5ddc8; background:#fffbf1; color:#735320}
+.note {padding:15px 19px; font-size:15px; line-height:1.6}
+.card.none p {color:#735320}
+.stMain [data-testid="stExpander"] details {border-radius:12px; border:1px solid var(--line); background:#fff}
+.stMain [data-testid="stExpander"] summary p {font-size:13.5px; color:#476476}
+.ev {padding:13px 0; border-bottom:1px solid #dfe9ed; color:var(--text); font-size:14px; line-height:1.65}
+.ev span {font-size:12.5px; color:#5a7180; font-variant-numeric:tabular-nums}
+.ev:first-child {padding-top:0}
+.ev:last-child {padding-bottom:0; border-bottom:0}
+.st-key-followups button {
+  background:#fff; min-height:37px; padding:7px 14px; color:var(--accent); border:1px solid #c0dcd8; border-radius:30px;
+}
+.st-key-followups button:hover {background:var(--mint); color:#03594f; border-color:#63b9a6}
+.st-key-followups button p {font-size:13px; font-weight:550; white-space:normal}
+@container (max-width:650px) {
+  .hero {min-height:170px}
+  .hero p {font-size:15px}
+  .hero h1 {font-size:31px; letter-spacing:-1.1px}
+  .intro {width:67%}
+}
+@container (max-width:490px) {
+  .art {display:none}
+  .intro {width:100%}
+  .hero {min-height:0}
+  .hero h1 {font-size:29px; margin:11px 0 8px}
+  .coverage {font-size:12px}
+}
+@media (max-width:760px) {
+  .stMainBlockContainer,[data-testid="stBottomBlockContainer"] {padding-inline:18px}
+  .stMainBlockContainer {padding-top:3.6rem; padding-bottom:1.5rem}
+  .st-key-welcome {padding:19px; border-radius:18px}
+  .st-key-masthead {padding-bottom:0}
+  .page-title,.suggest-heading {font-size:17px}
+  .st-key-starters {margin-top:6px}
+  .st-key-starters [role="tablist"] {gap:17px}
+  .st-key-starters [role="tab"] p {font-size:13px}
+  .st-key-starters .stButton button {padding:11px 12px; gap:10px}
+  .st-key-starters .stButton button > div > span {gap:10px}
+  .st-key-starters .stButton button p {font-size:14px}
+  .st-key-starters .stButton button::after {width:14px}
+  .ask div {max-width:92%; padding:10px 14px; font-size:15px}
+  .card {padding:17px; gap:12px}
+  .card p {font-size:15px}
+  .privacy {justify-content:flex-start; font-size:12px}
+}
+@media (min-width:761px) and (max-height:810px) {
+  .stMainBlockContainer {padding-top:3.25rem; padding-bottom:1.5rem}
+  .st-key-welcome {padding:16px 27px 23px}
+  .hero {min-height:158px}
+  .hero h1 {margin:9px 0}
+  .st-key-starters {margin-top:6px}
+  .st-key-starters .stButton button {min-height:55px; padding-block:9px}
+}
+@media (max-width:370px) {
+  .stMainBlockContainer,[data-testid="stBottomBlockContainer"] {padding-inline:12px}
+  .st-key-masthead button p {font-size:12px}
+  .st-key-starters [role="tablist"] {gap:11px}
+  .st-key-welcome {padding:15px}
+  .st-key-starters .stButton button::after {display:none}
+}
+@media (prefers-reduced-motion:reduce) {
+  .stApp *, .stApp *::before, .stApp *::after {transition:none!important; animation:none!important}
+}

@@ -1,0 +1,38 @@
+{
+  "answerable": [
+    ["What is the score scale used by Experian?", "experian", "300 to 900"],
+    ["Is it risky to max out my credit card, says Experian?", "experian", "utilisation"],
+    ["Does shopping around for loans dent my Experian score?", "experian", "temporarily lower"],
+    ["Can I see my Experian report without paying?", "experian", "free"],
+    ["Someone opened a card in my name, how do I report it to Experian?", "experian", "dispute"],
+    ["My paid loan is missing from Experian, what should I do?", "experian", "dispute"],
+    ["Do long standing accounts help at Experian?", "experian", "long credit history|credit age"],
+    ["How do I update my email with Experian?", "experian", "bank"],
+    ["When does Experian treat me as having defaulted?", "experian", "three to six months"],
+    ["What makes a hard inquiry different from a soft one?", "experian", "Hard enquiries"],
+    ["What kind of company is Equifax?", "equifax", "credit bureau"],
+    ["Which people are permitted to open my Equifax report?", "equifax", "authorised users"],
+    ["Is a credit lock possible with Equifax?", "equifax", "unavailable"],
+    ["How long after paying my EMI will Equifax show it?", "equifax", "batches|next submission"],
+    ["My application was turned down due to Equifax data, what must the bank do?", "equifax", "inform you"],
+    ["Do I get compensation for a slow Equifax dispute?", "equifax", "100 per day"],
+    ["What does Equifax advise for good credit?", "equifax", "timely"],
+    ["How do I get a mistake corrected at Equifax?", "equifax", "dispute resolution form"],
+    ["How do I open a dispute on the CRIF portal?", "crif", "portal"],
+    ["What is the time frame for CRIF disputes?", "crif", "30 days"],
+    ["Is CRIF able to alter my record by itself?", "crif", "authoris"],
+    ["What should I include in my email to CRIF?", "crif", "supporting document"],
+    ["Does an enquiry on CIBIL mean I have a new loan?", "cibil", "does not mean"],
+    ["How does the CIBIL score simulator help me?", "cibil", "illustrate"]
+  ],
+  "unanswerable": [
+    "Does my surname's first letter affect my score?",
+    "Can Equifax book me a flight?",
+    "What is the CRIF share price?",
+    "Does drinking coffee lower my Experian score?",
+    "How many countries does Experian operate in?",
+    "What is Sachin Tendulkar's credit score?",
+    "Will getting a passport improve my CIBIL score?",
+    "Which bank has the lowest home loan rate?"
+  ]
+}
